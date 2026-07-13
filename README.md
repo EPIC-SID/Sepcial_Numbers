@@ -1,6 +1,6 @@
 # Special Numbers Calculator
 
-A simple, robust, command-line Java application for checking various types of "special" numbers and performing a few common mathematical calculations.
+A simple, robust, command-line Java application for checking various types of "special" numbers and performing a few common mathematical calculations.    
 
 ## Features
 
